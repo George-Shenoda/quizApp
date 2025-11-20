@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+    --color-dark: #030712;
+    --color-dark-light: #080e1fd7;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+@layer components {
+    .on {
+        background-color: #0075ff !important;
+    }
+    .bad {
+        color: #dc0a0a;
+    }
+    .good {
+        color: #009688;
+    }
+    .perfect {
+        color: #0075ff;
+    }
+    .spans span{
+        width: 20px;
+        height: 20px;
+        background-color: #ddd;
+        margin-inline-end: 4px;
+        border-radius: 50%;
+    }
+}

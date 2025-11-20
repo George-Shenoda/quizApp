@@ -1,0 +1,22 @@
+{
+    "name": "quizapp",
+    "private": true,
+    "version": "0.0.0",
+    "type": "module",
+    "scripts": {
+        "dev": "vitest --environment jsdom & pug ./src/ -o ./ -P -w & vite",
+        "build": "pug ./src/ -o ./ -P && tsc && vite build",
+        "preview": "vite preview",
+        "test": "vitest --environment jsdom"
+    },
+    "devDependencies": {
+        "@tailwindcss/vite": "^4.1.17",
+        "jsdom": "^27.2.0",
+        "pug": "^3.0.3",
+        "pug-cli": "^1.0.0-alpha6",
+        "tailwindcss": "^4.1.17",
+        "typescript": "~5.9.3",
+        "vite": "^7.2.2",
+        "vitest": "^4.0.10"
+    }
+}

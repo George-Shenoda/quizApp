@@ -1,0 +1,49 @@
+<!DOCTYPE html >
+<html lang="en">
+  <head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Quiz App</title>
+    <script src="https://kit.fontawesome.com/4575cfd1b4.js" crossorigin="anonymous"></script>
+    <link rel="shortcut-icon" href="vite.svg"/>
+  </head>
+  <body class="p-0 m-0 font-[Tahoma,Arial] dark:text-white dark:bg-[#070d1d]">
+    <div class="container mx-auto">
+      <div class="quiz-app my-5 p-4 bg-[#f8f8f8] dark:bg-dark">
+        <div class="quiz-info flex bg-white dark:bg-dark-light p-5">
+          <div class="category flex-1 ">Category: <span>HTML</span></div>
+          <div class="count flex-1 text-right">Questions Count: <span>10</span></div>
+        </div>
+        <div class="quiz-area bg-white dark:bg-dark-light p-5 mt-4">
+          <h2 class="text-[24px] font-extrabold text-center">Why We Use &lt;br&gt; Element</h2>
+        </div>
+        <div class="answers-area bg-white dark:bg-dark-light pb-5 px-5">
+          <div class="answer bg-[#f8f8f8] dark:bg-dark p-4 not-last:border-b not-last:border-solid not-last:border-b-[#dfdfdf]">
+            <input class="peer" type="radio" id="answer_1" name="questions" checked="checked"/>
+            <label class="peer-checked:text-[#0075ff] cursor-pointer font-bold text-[#777] text-[17px] me-1.5 relative -top-px" for="answer_1">Answer 1</label>
+          </div>
+          <div class="answer bg-[#f8f8f8] dark:bg-dark p-4 not-last:border-b not-last:border-solid not-last:border-b-[#dfdfdf]">
+            <input class="peer" type="radio" id="answer_2" name="questions"/>
+            <label class="peer-checked:text-[#0075ff] cursor-pointer font-bold text-[#777] text-[17px] me-1.5 relative -top-px" for="answer_2">Answer 2</label>
+          </div>
+          <div class="answer bg-[#f8f8f8] dark:bg-dark p-4 not-last:border-b not-last:border-solid not-last:border-b-[#dfdfdf]">
+            <input class="peer" type="radio" id="answer_3" name="questions"/>
+            <label class="peer-checked:text-[#0075ff] cursor-pointer font-bold text-[#777] text-[17px] me-1.5 relative -top-px" for="answer_3">Answer 3</label>
+          </div>
+          <div class="answer bg-[#f8f8f8] dark:bg-dark p-4 not-last:border-b not-last:border-solid not-last:border-b-[#dfdfdf]">
+            <input class="peer" type="radio" id="answer_4" name="questions"/>
+            <label class="peer-checked:text-[#0075ff] cursor-pointer font-bold text-[#777] text-[17px] me-1.5 relative -top-px" for="answer_4">Answer 4</label>
+          </div>
+        </div>
+        <button class="submit-button bg-[#0075ff] block w-full py-2.5 px-3.5 border-none font-bold text-[18px] cursor-pointer rounded-md text-white mt-4 focus:outline-none">Submit</button>
+        <div class="bullets rounded-md bg-white dark:bg-dark-light flex text-center p-5 mt-4">
+          <div class="spans flex-1 flex"></div>
+          <div class="countdown me-5"><span class="minutes me-0.5"></span>:<span class="seconds ms-0.5"></span></div>
+          <button class="darkBtn cursor-pointer"> <i class="fa-solid fa-circle-half-stroke"></i></button>
+        </div>
+        <div class="result mt-3 text-center hidden"><span class="font-extrabold rate">Perfect</span> You answered <span class="right">10</span> from <span class="total">10</span></div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"> </script>
+  </body>
+</html>

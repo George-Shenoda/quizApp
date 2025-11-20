@@ -1,0 +1,35 @@
+doctype html 
+html(lang="en")
+    include ./includes/head.pug
+    body(class="p-0 m-0 font-[Tahoma,Arial] dark:text-white dark:bg-[#070d1d]")
+        div(class="container mx-auto")
+            div(class="quiz-app my-5 p-4 bg-[#f8f8f8] dark:bg-dark")
+                div(class="quiz-info flex bg-white dark:bg-dark-light p-5")
+                    div(class="category flex-1 ")
+                        | Category: 
+                        span HTML
+                    div(class="count flex-1 text-right")
+                        | Questions Count: 
+                        span 10
+                div(class="quiz-area bg-white dark:bg-dark-light p-5 mt-4")
+                    h2(class="text-[24px] font-extrabold text-center") #{'Why We Use <br> Element'}
+                div(class="answers-area bg-white dark:bg-dark-light pb-5 px-5")
+                    - for (var i = 1; i <= 4; i++)
+                        div(class="answer bg-[#f8f8f8] dark:bg-dark p-4 not-last:border-b not-last:border-solid not-last:border-b-[#dfdfdf]")
+                            -if (i === 1)
+                                input(type="radio", id=`answer_${i}` name="questions" checked class="peer")
+                            -else 
+                                input(type="radio", id=`answer_${i}` name="questions" class="peer")
+                            label(for=`answer_${i}` class="peer-checked:text-[#0075ff] cursor-pointer font-bold text-[#777] text-[17px] me-1.5 relative -top-px") Answer #{i}
+                button(class="submit-button bg-[#0075ff] block w-full py-2.5 px-3.5 border-none font-bold text-[18px] cursor-pointer rounded-md text-white mt-4 focus:outline-none")
+                    | Submit
+                div(class="bullets rounded-md bg-white dark:bg-dark-light flex text-center p-5 mt-4")
+                    div(class="spans flex-1 flex")
+                    div(class="countdown me-5")
+                        span(class="minutes me-0.5")
+                        |:
+                        span(class="seconds ms-0.5")
+                    button(class="darkBtn cursor-pointer") 
+                        i(class="fa-solid fa-circle-half-stroke")
+                div(class="result mt-3 text-center hidden") #[span(class="font-extrabold rate") Perfect] You answered #[span(class="right") 10] from #[span(class="total") 10]
+        script(type="module", src="/src/main.ts") 
